@@ -1,0 +1,21 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/ai/chat/page": "/ai/chat",
+  "/ai/translate/page": "/ai/translate",
+  "/ai/voice-notes/page": "/ai/voice-notes",
+  "/api/auth/[...nextauth]/route": "/api/auth/[...nextauth]",
+  "/collaborate/page": "/collaborate",
+  "/documents/page": "/documents",
+  "/favicon.ico/route": "/favicon.ico",
+  "/login/page": "/login",
+  "/page": "/",
+  "/search/page": "/search",
+  "/settings/page": "/settings",
+  "/tools/annotate/page": "/tools/annotate",
+  "/tools/compress/page": "/tools/compress",
+  "/tools/image-to-pdf/page": "/tools/image-to-pdf",
+  "/tools/merge/page": "/tools/merge",
+  "/tools/pdf-to-text/page": "/tools/pdf-to-text",
+  "/tools/split/page": "/tools/split"
+}
